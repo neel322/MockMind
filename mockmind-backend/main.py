@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from routes import auth, resume, interview
 
+import utils.transport
+import utils.session
 app = FastAPI(title="MockMind API")
 
 app.add_middleware(
